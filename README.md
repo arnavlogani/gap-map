@@ -2,11 +2,34 @@
 
 **Where on Long Island is food needed most, and how do we get it there?**
 
-Gap Map is a Palantir Foundry Workshop app built for PanRelief, a 501(c)(3). It ranks all 175 ZIP code areas in Nassau and Suffolk counties by modeled food need. It then routes donors to a real food pantry near them that can use what they have.
+**Problem.** For six years, PanRelief, a 501(c)(3), decided where food went through personal networks. Donors gave to the pantry closest to them, not the one that needed it most.
+
+**What I built.** Gap Map, a Palantir Foundry Workshop app. It ranks all 175 ZIP code areas in Nassau and Suffolk counties by modeled food need. It then routes donors to a real food pantry near them that can use what they have.
+
+**Result.** The first Gap Map-directed drive sent 300 lbs of food to a ZIP code with 4.5x the food insecurity of the one next door. [Details below.](#result-the-first-gap-map-directed-drive)
 
 > **Authorship.** I did every line of code, design decision, modeling choice, dataset selection, transformation and piece of problem decomposition in this repo by hand. Claude helped write the markdown files, and Palantir's AI FDE helped build the Workshop app in Foundry. 
 
 ![Need map](4-workshop/images/need-map.png)
+
+---
+
+## Result: the first Gap Map-directed drive
+
+Melville and Wyandanch share a border. PanRelief's donors were giving in Melville. The Gap Map showed the need was next door:
+
+| | Melville (11747) | Wyandanch (11798) |
+|---|---|---|
+| Need class | 2 | 5 (highest) |
+| Adults food insecure | 7.0% (1,154) | 31.7% (3,987) |
+
+Wyandanch's rate is 4.5x Melville's. So PanRelief's drive with the Asa'Mai Hindu Temple in Hicksville, run the week leading up to and including the temple's Diwali Mela (Oct 2026), sent its 300 lbs of food to Wyandanch.
+
+![Gap-map directed drive](images/gap-map-drive.jpg)
+
+*Gap-map directed drive.*
+
+Wyandanch is flagged low confidence: its Census data is missing, so its score rests on the CDC survey estimate alone.
 
 ---
 
