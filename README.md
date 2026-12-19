@@ -2,11 +2,38 @@
 
 **Where on Long Island is food needed most, and how do we get it there?**
 
-Gap Map is a Palantir Foundry Workshop app built for PanRelief, a 501(c)(3). It ranks all 175 ZIP code areas in Nassau and Suffolk counties by modeled food need. It then routes donors to a real food pantry near them that can use what they have.
+**Problem.** For six years, PanRelief, a 501(c)(3), decided where food went through personal networks. Donors gave to the pantry closest to them, not the one that needed it most.
+
+**What I built.** Gap Map, a Palantir Foundry Workshop app. It ranks all 175 ZIP code areas in Nassau and Suffolk counties by modeled food need. It then routes donors to a real food pantry near them that can use what they have.
+
+**Impact.** The Gap Map showed that the town next to where our donors were giving had 4.5x the food insecurity, so we drove 3 extra miles and delivered 300 lbs of food there. [Details below.](#impact)
 
 > **Authorship.** I did every line of code, design decision, modeling choice, dataset selection, transformation and piece of problem decomposition in this repo by hand. Claude helped write the markdown files, and Palantir's AI FDE helped build the Workshop app in Foundry. 
 
 ![Need map](4-workshop/images/need-map.png)
+
+---
+
+## Impact
+
+Donors in Melville were giving to a pantry in an area the Gap Map rates need class 2. The Gap Map showed that Wyandanch, the next town over, is need class 5. So for PanRelief's week-long drive with the Asa'Mai Hindu Temple (Oct 2026), we drove 3 extra miles and delivered its **300 lbs of food** to a place **4.5x more food insecure**.
+
+<table>
+<tr>
+<td>
+
+| | Melville (11747) | Wyandanch (11798) |
+|---|---|---|
+| Need class | 2 | 5 (highest) |
+| Adults food insecure | 7.0% (1,154) | 31.7% (3,987) |
+
+</td>
+<td width="260" align="center">
+<img src="images/gap-map-drive.jpg" width="240" alt="Gap-map directed drive"><br>
+<em>Gap-map directed drive.</em>
+</td>
+</tr>
+</table>
 
 ---
 
