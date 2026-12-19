@@ -6,7 +6,7 @@
 
 **What I built.** Gap Map, a Palantir Foundry Workshop app. It ranks all 175 ZIP code areas in Nassau and Suffolk counties by modeled food need. It then routes donors to a real food pantry near them that can use what they have.
 
-**Result.** The Gap Map showed that the town next to where our donors were giving had 4.5x the food insecurity, so we drove 3 extra miles and delivered 300 lbs of food there. [Details below.](#result-the-first-gap-map-directed-drive)
+**Impact.** The Gap Map showed that the town next to where our donors were giving had 4.5x the food insecurity, so we drove 3 extra miles and delivered 300 lbs of food there. [Details below.](#impact)
 
 > **Authorship.** I did every line of code, design decision, modeling choice, dataset selection, transformation and piece of problem decomposition in this repo by hand. Claude helped write the markdown files, and Palantir's AI FDE helped build the Workshop app in Foundry. 
 
@@ -14,9 +14,9 @@
 
 ---
 
-## Result: the first Gap Map-directed drive
+## Impact
 
-Donors in Melville were giving to a pantry in an area the Gap Map rates need class 2. The Gap Map showed that Wyandanch, the next town over, is need class 5. So for PanRelief's week-long drive with the Asa'Mai Hindu Temple (Oct 2026), we drove 3 extra miles and delivered its 300 lbs of food to a place 4.5x more food insecure.
+Donors in Melville were giving to a pantry in an area the Gap Map rates need class 2. The Gap Map showed that Wyandanch, the next town over, is need class 5. So for PanRelief's week-long drive with the Asa'Mai Hindu Temple (Oct 2026), we drove 3 extra miles and delivered its **300 lbs of food** to a place **4.5x more food insecure**.
 
 <table>
 <tr>
