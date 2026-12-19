@@ -2,6 +2,8 @@
 
 **Where on Long Island is food needed most, and how do we get it there?**
 
+**Live:** [panrelief.com/gap-map](https://panrelief.com/gap-map)
+
 **Problem.** For six years, PanRelief, a 501(c)(3), decided where food went through personal networks. Donors gave to the pantry closest to them, not the one that needed it most.
 
 **What I built.** Gap Map, a Palantir Foundry Workshop app. It ranks all 175 ZIP code areas in Nassau and Suffolk counties by modeled food need. It then routes donors to a real food pantry near them that can use what they have.
