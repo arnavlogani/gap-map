@@ -6,7 +6,7 @@
 
 **What I built.** Gap Map, a Palantir Foundry Workshop app. It ranks all 175 ZIP code areas in Nassau and Suffolk counties by modeled food need. It then routes donors to a real food pantry near them that can use what they have.
 
-**Result.** The first Gap Map-directed drive sent 300 lbs of food to a ZIP code with 4.5x the food insecurity of the one next door. [Details below.](#result-the-first-gap-map-directed-drive)
+**Result.** The Gap Map showed that the town next to where our donors were giving had 4.5x the food insecurity, so we drove 3 extra miles and delivered 300 lbs of food there. [Details below.](#result-the-first-gap-map-directed-drive)
 
 > **Authorship.** I did every line of code, design decision, modeling choice, dataset selection, transformation and piece of problem decomposition in this repo by hand. Claude helped write the markdown files, and Palantir's AI FDE helped build the Workshop app in Foundry. 
 
@@ -16,20 +16,24 @@
 
 ## Result: the first Gap Map-directed drive
 
-Melville and Wyandanch share a border. PanRelief's donors were giving in Melville. The Gap Map showed the need was next door:
+Donors in Melville were giving to a pantry in an area the Gap Map rates need class 2. The Gap Map showed that Wyandanch, the next town over, is need class 5. So for PanRelief's week-long drive with the Asa'Mai Hindu Temple (Oct 2026), we drove 3 extra miles and delivered its 300 lbs of food to a place 4.5x more food insecure.
+
+<table>
+<tr>
+<td>
 
 | | Melville (11747) | Wyandanch (11798) |
 |---|---|---|
 | Need class | 2 | 5 (highest) |
 | Adults food insecure | 7.0% (1,154) | 31.7% (3,987) |
 
-Wyandanch's rate is 4.5x Melville's. So PanRelief's drive with the Asa'Mai Hindu Temple in Hicksville, run the week leading up to and including the temple's Diwali Mela (Oct 2026), sent its 300 lbs of food to Wyandanch.
-
-![Gap-map directed drive](images/gap-map-drive.jpg)
-
-*Gap-map directed drive.*
-
-Wyandanch is flagged low confidence: its Census data is missing, so its score rests on the CDC survey estimate alone.
+</td>
+<td width="260" align="center">
+<img src="images/gap-map-drive.jpg" width="240" alt="Gap-map directed drive"><br>
+<em>Gap-map directed drive.</em>
+</td>
+</tr>
+</table>
 
 ---
 
